@@ -4,14 +4,14 @@ Thank you for helping improve this computer-literacy resource.
 
 ## Before contributing
 - Search existing lessons and issues to avoid duplication.
-- Prefer primary, authoritative sources and check that they are current.
+- Prefer primary, authoritative sources and verify that they are current.
 - Write explanations in original language; do not reproduce paid course books or proprietary manuals.
 - Confirm code, images, fonts and datasets may be redistributed under their licences.
 
 ## Documentation standards
 - Use Markdown headings in logical order.
 - Explain acronyms at first use.
-- Label OS, shell, application and version when relevant.
+- Label operating system, shell, application and version when relevant.
 - Include a safe, reproducible example and expected result.
 - Warn before commands that alter files, accounts, permissions, disks or network configuration.
 - Add a practice task or knowledge check where appropriate.

@@ -9,7 +9,7 @@ Demonstrate integrated computer literacy by producing a documented digital portf
 3. Presentation: six to eight slides summarizing the project and citing sources.
 4. File system: organized folders and a verified backup.
 5. Web page: responsive HTML/CSS with semantic structure and keyboard-accessible navigation.
-6. Python script: small utility that validates or summarizes fictional data.
+6. Python script: a small utility that validates or summarizes fictional data.
 7. Database: schema with primary/foreign keys and three useful SQL queries.
 8. GitHub repository: clear README, module links, licence, source references and meaningful commits.
 9. Security note: explain fictional data, access control and backup protection.
