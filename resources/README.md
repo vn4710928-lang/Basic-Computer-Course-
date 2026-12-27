@@ -1,13 +1,5 @@
-# Learning Resources
+# Resources
 
-This folder collects useful study aids and reference material for beginners.
+See [References & Further Reading](references.md) for official and educational resources grouped by topic.
 
-## Planned resources
-
-- Computer terminology glossary
-- Keyboard shortcut reference
-- Revision notes and quick summaries
-- Practice questions and quizzes
-- Trusted external learning links
-
-Please verify external resources before relying on them. Materials added here should be relevant to beginner-level computer education.
+Prefer current publisher documentation for version-sensitive details. External websites can change; if a link is unavailable, search the publisher's official documentation by page title.
