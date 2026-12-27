@@ -24,4 +24,9 @@
 19. [AI, Digital Literacy & Ethics](19-ai-digital-literacy-and-ethics.md)
 20. [IT Support & Professional Practice](20-it-support-and-professional-practice.md)
 
+## Quick-reference sheets
+- [Command-Line Cheat Sheet](../reference/command-cheatsheet.md)
+- [Keyboard Shortcut Quick Reference](../reference/shortcut-reference.md)
+- [Spreadsheet Formula Cookbook](../reference/office-formula-cookbook.md)
+
 Use the [syllabus](../docs/syllabus.md), [learning path](../docs/learning-path.md), [glossary](../docs/glossary.md), [knowledge checks](../practical/knowledge-checks.md) and [official references](../resources/references.md).

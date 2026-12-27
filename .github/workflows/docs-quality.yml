@@ -11,15 +11,15 @@ permissions:
   contents: read
 
 jobs:
-  markdown:
-    name: Markdown lint
+  documentation:
+    name: Validate documentation links
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          node-version: 22
-      - name: Run markdownlint-cli2
-        run: npx --yes markdownlint-cli2 "**/*.md"
+          python-version: "3.x"
+      - name: Check local Markdown links
+        run: python scripts/check_docs.py

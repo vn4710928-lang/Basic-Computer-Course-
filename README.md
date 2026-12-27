@@ -4,7 +4,7 @@
 
 **A structured, practical computer-literacy curriculum — from digital foundations to developer workflows.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 [![Modules](https://img.shields.io/badge/Curriculum-20%20modules-2563eb.svg)](lessons/README.md)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Linux%20%7C%20Web-0f766e.svg)](#platform-coverage)
 
@@ -45,6 +45,7 @@ This repository covers computer fundamentals, hardware, operating systems, offic
 - lessons/ — twenty subject modules.
 - practical/ — exercises, assessment and capstone.
 - resources/ — official references and further reading.
+- reference/ — command, keyboard shortcut and spreadsheet formula quick references.
 - .github/workflows/ — automated documentation quality checks.
 
 ## Recommended starting points
@@ -62,7 +63,7 @@ Commands are labelled by shell. Read explanations before running them. Disk, par
 Lessons use original explanations and link to public official references. Publicly accessible material is not automatically public domain. Respect licences and do not commit credentials, private data or copyrighted course books.
 
 ## Contribution and security
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes and [SECURITY.md](SECURITY.md) before reporting a security concern. Documentation quality checks run on pushes and pull requests.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes and [SECURITY.md](SECURITY.md) before reporting a security concern. Automated documentation link and structure checks run on pushes and pull requests.
 
 ## Scope
 This is an independent educational resource. It is not an official NIELIT CCC course, accredited qualification or guarantee of employment. Check the relevant awarding body's current requirements for formal certification.
