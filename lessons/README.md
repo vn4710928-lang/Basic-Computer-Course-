@@ -1,21 +1,18 @@
-# Lessons
+# Course Lessons
 
-This folder contains topic-wise notes for the Basic Computer Course.
+Follow the curriculum in order or select an individual module:
 
-## Planned modules
+1. [Computer Fundamentals](01-computer-fundamentals.md)
+2. [Hardware & Peripherals](02-hardware-and-peripherals.md)
+3. [Software & Operating Systems](03-software-and-operating-systems.md)
+4. [Windows Essentials](04-windows-essentials.md)
+5. [Command-Line Reference](05-command-line-reference.md)
+6. [Keyboard Shortcuts](06-keyboard-shortcuts.md)
+7. [Office Productivity](07-office-productivity.md)
+8. [Internet & Networking](08-internet-and-networking.md)
+9. [Cybersecurity & Privacy](09-cybersecurity-and-privacy.md)
+10. [Digital Skills & File Management](10-digital-skills-and-file-management.md)
+11. [Troubleshooting & Maintenance](11-troubleshooting-and-maintenance.md)
+12. [Practical Lab](12-practical-lab.md)
 
-1. Computer Fundamentals
-2. Computer Hardware
-3. Software and Operating Systems
-4. Input and Output Devices
-5. Memory and Storage
-6. Windows and File Management
-7. MS Word
-8. MS Excel
-9. MS PowerPoint
-10. Internet and Email
-11. Keyboard Shortcuts
-
-Lessons may include simple explanations, examples, diagrams, and revision questions.
-
-> Lesson files will be added module by module.
+Use the [syllabus](../docs/syllabus.md), [glossary](../docs/glossary.md) and [references](../resources/references.md) alongside the lessons.
