@@ -46,6 +46,7 @@ This repository covers computer fundamentals, hardware, operating systems, offic
 - practical/ — exercises, assessment and capstone.
 - resources/ — official references and further reading.
 - reference/ — command, keyboard shortcut and spreadsheet formula quick references.
+- scripts/ — repository documentation validation tools.
 - .github/workflows/ — automated documentation quality checks.
 
 ## Recommended starting points
