@@ -1,14 +1,39 @@
-# Practical Exercises
+# Practical Assessment Checklist
 
-This folder is for hands-on activities that help learners apply what they study.
+Tick a task only after the learner demonstrates it and explains the result.
 
-## Planned practice areas
+## Computer operation
+- [ ] Identify CPU, RAM, storage and peripherals.
+- [ ] Find OS and hardware information.
+- [ ] Use keyboard and pointer/touch controls.
+- [ ] Lock the device and use a standard account.
 
-- Identify computer parts and peripherals.
-- Create, rename, copy, move, and organize files and folders.
-- Type and format a document in a word processor.
-- Enter data and use basic formulas in a spreadsheet.
-- Create a simple slide presentation.
-- Use a web browser and compose an email safely.
+## Files and commands
+- [ ] Create, rename, copy, move and search files.
+- [ ] Explain common file extensions.
+- [ ] Navigate directories in an appropriate shell.
+- [ ] Use help before unfamiliar commands.
+- [ ] Recognize destructive operations.
 
-> Practical worksheets and step-by-step tasks will be added here.
+## Productivity
+- [ ] Format a document using heading styles.
+- [ ] Create a spreadsheet with formulas and verify results.
+- [ ] Build a clear presentation.
+- [ ] Export a document to PDF.
+- [ ] Share a file with least-privilege access.
+
+## Internet and security
+- [ ] Explain browser, URL and DNS.
+- [ ] Identify suspicious links and attachments.
+- [ ] Use unique passwords and MFA.
+- [ ] Check update and backup status.
+- [ ] Explain what must not be posted publicly.
+
+## Troubleshooting
+- [ ] Describe a symptom clearly.
+- [ ] Check basic causes before changing settings.
+- [ ] Record changes and verify the result.
+- [ ] Know when to stop and seek qualified help.
+
+
+See the [Practical Lab](../lessons/12-practical-lab.md) for guided exercises.
