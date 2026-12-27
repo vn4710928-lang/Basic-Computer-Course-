@@ -1,7 +1,6 @@
-# Course Lessons
+# Course Lessons — Complete Index
 
-Follow the curriculum in order or select an individual module:
-
+## Core computer literacy
 1. [Computer Fundamentals](01-computer-fundamentals.md)
 2. [Hardware & Peripherals](02-hardware-and-peripherals.md)
 3. [Software & Operating Systems](03-software-and-operating-systems.md)
@@ -15,4 +14,14 @@ Follow the curriculum in order or select an individual module:
 11. [Troubleshooting & Maintenance](11-troubleshooting-and-maintenance.md)
 12. [Practical Lab](12-practical-lab.md)
 
-Use the [syllabus](../docs/syllabus.md), [glossary](../docs/glossary.md) and [references](../resources/references.md) alongside the lessons.
+## Extended digital and technical skills
+13. [Storage, Filesystems & Backup Engineering](13-storage-filesystems-and-backups.md)
+14. [Mobile, Cloud & Digital Services](14-mobile-cloud-and-digital-services.md)
+15. [Web Development: HTML, CSS & JavaScript](15-web-development-html-css-javascript.md)
+16. [Python Programming Foundations](16-python-programming-foundations.md)
+17. [Databases & SQL](17-databases-and-sql.md)
+18. [Git & GitHub Workflow](18-git-and-github-workflow.md)
+19. [AI, Digital Literacy & Ethics](19-ai-digital-literacy-and-ethics.md)
+20. [IT Support & Professional Practice](20-it-support-and-professional-practice.md)
+
+Use the [syllabus](../docs/syllabus.md), [learning path](../docs/learning-path.md), [glossary](../docs/glossary.md), [knowledge checks](../practical/knowledge-checks.md) and [official references](../resources/references.md).

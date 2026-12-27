@@ -1,11 +1,9 @@
-# Documentation
+# Course Documentation
 
-- [Course syllabus](syllabus.md) — outcomes and module coverage.
-- [Learning path](learning-path.md) — suggested study sequence.
-- [Glossary](glossary.md) — essential terminology.
+- [Syllabus](syllabus.md) — learning outcomes, modules and assessment.
+- [Learning Path](learning-path.md) — suggested study sequence and schedule.
+- [Glossary](glossary.md) — essential technical terminology.
 
-## Editorial standards
-Keep material accurate, platform-aware and practical. State version limitations. Commands must identify their shell, purpose and risks. Shortcuts must identify the application/platform.
+Keep material accurate, platform-aware, practical and accessible. State version limitations. Commands must identify their shell, purpose and risks. Shortcuts must identify the application/platform. Explain acronyms at first use.
 
-## Contributing
-Check for duplicate content, use descriptive headings, explain acronyms, include safe reproducible examples and cite authoritative sources. Never include credentials, personal information or unlicensed textbook content. Open an issue for corrections or submit a pull request with a concise summary and verification notes.
+Check for duplicate content, use descriptive headings, include safe reproducible examples and cite authoritative sources. Never include credentials, personal information or unlicensed textbook content. See the repository [contribution guide](../CONTRIBUTING.md).

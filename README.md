@@ -2,71 +2,69 @@
 
 <div align="center">
 
-**A structured, practical reference for computer literacy, productivity, command-line skills, networking and digital safety.**
+**A structured, practical computer-literacy curriculum — from digital foundations to developer workflows.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Curriculum](https://img.shields.io/badge/Curriculum-12%20modules-2563eb.svg)](#curriculum)
+[![Modules](https://img.shields.io/badge/Curriculum-20%20modules-2563eb.svg)](lessons/README.md)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Linux%20%7C%20Web-0f766e.svg)](#platform-coverage)
 
 </div>
 
 ## Project overview
 
-Basic Computer Course is a modular, documentation-first computer education repository. It combines foundational concepts, operating-system skills, office productivity, command references, networking, cybersecurity, troubleshooting and practical exercises in one navigable curriculum.
-
-The goal is not a list of disconnected definitions. Each subject is organized around concepts, real-world use, safe procedures, examples and practice tasks. It can serve as a self-study reference, classroom companion or foundation for a structured training programme.
+This repository covers computer fundamentals, hardware, operating systems, office productivity, command-line tools, networking, cybersecurity, cloud services, programming, databases, Git/GitHub and professional IT support. Lessons combine concepts, examples, platform notes, safe procedures and practical tasks.
 
 ## Curriculum
 
-| Module | Subject | Coverage |
-|---|---|---|
-| 01 | [Computer Fundamentals](lessons/01-computer-fundamentals.md) | Data, information, IPO, generations, types, number systems and units |
+| No. | Module | Main coverage |
+|---:|---|---|
+| 01 | [Computer Fundamentals](lessons/01-computer-fundamentals.md) | Data, IPO, computer types, number systems and units |
 | 02 | [Hardware & Peripherals](lessons/02-hardware-and-peripherals.md) | CPU, motherboard, RAM, storage, ports and devices |
-| 03 | [Software & Operating Systems](lessons/03-software-and-operating-systems.md) | Software, OS concepts, booting, processes and filesystems |
-| 04 | [Windows Essentials](lessons/04-windows-essentials.md) | Desktop, settings, accounts, files, maintenance and accessibility |
-| 05 | [Command-Line Reference](lessons/05-command-line-reference.md) | CMD, PowerShell and Linux commands |
-| 06 | [Keyboard Shortcuts](lessons/06-keyboard-shortcuts.md) | Windows, file management, browsers and office shortcuts |
-| 07 | [Office Productivity](lessons/07-office-productivity.md) | Word processing, spreadsheets, presentations and PDF |
-| 08 | [Internet & Networking](lessons/08-internet-and-networking.md) | Web, email, IP, DNS, routers, Wi-Fi and LAN/WAN |
-| 09 | [Cybersecurity & Privacy](lessons/09-cybersecurity-and-privacy.md) | Passwords, MFA, phishing, malware, backups and privacy |
-| 10 | [Digital Skills & File Management](lessons/10-digital-skills-and-file-management.md) | Formats, cloud storage, compression, printing and accessibility |
-| 11 | [Troubleshooting & Maintenance](lessons/11-troubleshooting-and-maintenance.md) | Diagnostic workflow, common faults, updates and prevention |
-| 12 | [Practical Lab](lessons/12-practical-lab.md) | Guided exercises and skill assessments |
+| 03 | [Software & Operating Systems](lessons/03-software-and-operating-systems.md) | OS, processes, boot, drivers and filesystems |
+| 04 | [Windows Essentials](lessons/04-windows-essentials.md) | Desktop, Settings, File Explorer, accounts and maintenance |
+| 05 | [Command-Line Reference](lessons/05-command-line-reference.md) | CMD, PowerShell, Bash, pipes and safe command use |
+| 06 | [Keyboard Shortcuts](lessons/06-keyboard-shortcuts.md) | Windows, File Explorer, browsers and Office |
+| 07 | [Office Productivity](lessons/07-office-productivity.md) | Word/Writer, Excel/Calc, PowerPoint/Impress and PDF |
+| 08 | [Internet & Networking](lessons/08-internet-and-networking.md) | IP, DNS, DHCP, TCP/UDP, Wi-Fi and troubleshooting |
+| 09 | [Cybersecurity & Privacy](lessons/09-cybersecurity-and-privacy.md) | MFA, phishing, malware, backups and incident response |
+| 10 | [Digital Skills & File Management](lessons/10-digital-skills-and-file-management.md) | Formats, folders, cloud, printing and accessibility |
+| 11 | [Troubleshooting & Maintenance](lessons/11-troubleshooting-and-maintenance.md) | Diagnostic workflow and preventive maintenance |
+| 12 | [Practical Lab](lessons/12-practical-lab.md) | Guided exercises |
+| 13 | [Storage & Backup Engineering](lessons/13-storage-filesystems-and-backups.md) | Filesystems, partitions, checksums and recovery |
+| 14 | [Mobile, Cloud & Digital Services](lessons/14-mobile-cloud-and-digital-services.md) | Mobile safety, cloud models and digital payments |
+| 15 | [Web Development](lessons/15-web-development-html-css-javascript.md) | HTML, CSS, JavaScript and accessibility |
+| 16 | [Python Programming](lessons/16-python-programming-foundations.md) | Syntax, data types, functions, files and exercises |
+| 17 | [Databases & SQL](lessons/17-databases-and-sql.md) | Relational design, keys, queries and transactions |
+| 18 | [Git & GitHub](lessons/18-git-and-github-workflow.md) | Commits, branches, remotes and pull requests |
+| 19 | [AI & Digital Ethics](lessons/19-ai-digital-literacy-and-ethics.md) | AI limitations, privacy, source checking and copyright |
+| 20 | [IT Support Practice](lessons/20-it-support-and-professional-practice.md) | Service desk, incident lifecycle and documentation |
 
-## Repository structure
+## Repository map
 
 - docs/ — syllabus, learning path and glossary.
-- lessons/ — twelve detailed subject modules.
-- practical/ — assessment checklist and lab guidance.
-- resources/ — public official references and further reading.
+- lessons/ — twenty subject modules.
+- practical/ — exercises, assessment and capstone.
+- resources/ — official references and further reading.
+- .github/workflows/ — automated documentation quality checks.
 
-## How to use this course
-
+## Recommended starting points
 1. Read the [syllabus](docs/syllabus.md) and [learning path](docs/learning-path.md).
-2. Study modules in order, or open a specific subject from the curriculum.
-3. Reproduce examples on a test device or in a non-critical folder.
-4. Complete the [practical lab](lessons/12-practical-lab.md) and [assessment checklist](practical/assessment-checklist.md).
-5. Use the [glossary](docs/glossary.md) and [official references](resources/references.md) for revision.
+2. Browse the [lesson index](lessons/README.md).
+3. Use the [glossary](docs/glossary.md).
+4. Complete the [assessment](practical/assessment-checklist.md) and [capstone](practical/capstone-project.md).
 
 ## Platform coverage
+Windows 10/11, common GNU/Linux distributions, web browsers, Microsoft Office/Microsoft 365 and LibreOffice. Features and shortcuts vary by release, locale and configuration. macOS concepts are included where noted; this is not a full macOS administration manual.
 
-- Windows 10/11: desktop workflows, File Explorer, shortcuts, Command Prompt and PowerShell.
-- Linux: shell fundamentals and common GNU/Linux commands; availability varies by distribution.
-- Office suites: Microsoft Office and LibreOffice concepts; shortcuts/features vary by version and locale.
-- Web: browser, search, email, cloud collaboration and online safety.
+## Quality, safety and source policy
+Commands are labelled by shell. Read explanations before running them. Disk, partition, account, permission and deletion operations can cause permanent loss. Practise in a disposable environment and back up important data.
 
-## Safety and accuracy
+Lessons use original explanations and link to public official references. Publicly accessible material is not automatically public domain. Respect licences and do not commit credentials, private data or copyrighted course books.
 
-Commands are labelled by shell. Read the explanation before running them. Some commands require administrator privileges or can permanently change files, disks, accounts or network settings. Do not run unfamiliar commands on a production device. Back up important data first.
+## Contribution and security
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes and [SECURITY.md](SECURITY.md) before reporting a security concern. Documentation quality checks run on pushes and pull requests.
 
-This repository is an original educational compilation. External sources are linked in [Resources & References](resources/references.md). Product names belong to their respective owners. Do not commit passwords, API keys, personal data or copyrighted course books.
+## Scope
+This is an independent educational resource. It is not an official NIELIT CCC course, accredited qualification or guarantee of employment. Check the relevant awarding body's current requirements for formal certification.
 
-## Contribution standards
-
-Use descriptive headings, explain acronyms, include reproducible safe examples, state platform/version limitations and cite authoritative sources for version-sensitive facts. See [documentation guidance](docs/README.md).
-
-<div align="center">
-
-**Understand the computer. Use it productively. Work safely.**
-
-</div>
+<div align="center">**Understand technology. Build practical skills. Work safely.**</div>

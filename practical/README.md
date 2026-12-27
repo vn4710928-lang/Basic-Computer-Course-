@@ -1,5 +1,8 @@
-# Practical Exercises
+# Practical Learning & Assessment
 
-The guided activities are in [Module 12 — Practical Lab](../lessons/12-practical-lab.md).
+- [Practical Lab](../lessons/12-practical-lab.md) — guided exercises.
+- [Assessment Checklist](assessment-checklist.md) — observable skills.
+- [Knowledge Checks](knowledge-checks.md) — revision questions with answer key.
+- [Capstone Project](capstone-project.md) — integrated final portfolio.
 
-Use the [assessment checklist](assessment-checklist.md) to track demonstrated skills. Work only with devices, accounts and data you are authorized to use. Use fictional data in examples and redact personal information from evidence.
+Use fictional data, authorized devices and a disposable practice folder. Never include passwords, OTPs, financial details or personal identifiers in submitted evidence.
