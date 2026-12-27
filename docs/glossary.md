@@ -1,33 +1,47 @@
-# Computer Glossary
+# Computer & Digital Technology Glossary
 
-| Term | Definition |
+| Term | Meaning |
 |---|---|
-| Application | Software designed to perform a user task. |
-| Backup | Separate copy of data used for recovery. |
-| Bandwidth | Data-carrying capacity of a connection over time. |
-| BIOS/UEFI | Firmware interface that initializes hardware and starts boot. |
+| Access point | Device providing wireless network access to a LAN. |
+| Algorithm | Finite, defined steps for solving a problem. |
+| API | Application Programming Interface. |
+| Application | Software designed for a user task. |
+| Backup | Separate recoverable copy of data. |
+| Bandwidth | Maximum data-carrying capacity over time. |
+| BIOS/UEFI | Firmware that initializes hardware and starts boot. |
 | Bit | Binary digit, 0 or 1. |
-| Boot | Process of starting a computer and loading its OS. |
-| Browser | Application used to access websites and web apps. |
-| Byte | Group of 8 bits. |
-| Cache | Temporary data retained to speed up access. |
-| Cloud computing | Computing resources/services delivered over a network. |
-| CPU | Central Processing Unit; executes instructions. |
-| DNS | Domain Name System; resolves domain names to records. |
+| Boot | Starting a computer and loading its OS. |
+| Browser | Application for accessing web content. |
+| Byte | Eight bits. |
+| Cache | Data retained to speed up later access. |
+| Cloud computing | Computing resources delivered as network services. |
+| CPU | Central Processing Unit. |
+| CSS | Cascading Style Sheets. |
+| DBMS | Database Management System. |
+| DHCP | Dynamic Host Configuration Protocol. |
+| DNS | Domain Name System. |
 | Driver | Software interface between OS and hardware. |
-| Firewall | System controlling network traffic by rules. |
+| Encryption | Transforming data so it is unreadable without the key. |
+| Firewall | System enforcing network traffic rules. |
+| Filesystem | Method for organizing and retrieving stored data. |
+| Git | Distributed version-control system. |
+| GitHub | Platform for hosting and collaborating on Git repositories. |
 | GUI | Graphical User Interface. |
-| HDD | Hard Disk Drive using magnetic storage. |
+| HDD | Hard Disk Drive. |
+| HTML | HyperText Markup Language. |
+| HTTP/HTTPS | Web transfer protocols; HTTPS uses TLS protection. |
 | IP address | Network-layer address for an interface. |
 | LAN | Local Area Network. |
-| Malware | Software designed to harm, disrupt, spy or gain unauthorized access. |
+| Malware | Software intended to harm, spy or gain unauthorized access. |
 | MFA | Multi-Factor Authentication. |
-| Operating system | Core software managing hardware, applications and resources. |
-| Phishing | Deceptive attempt to obtain information or prompt unsafe action. |
-| RAM | Volatile working memory for active programs and data. |
+| Operating system | Software managing hardware, applications and resources. |
+| Phishing | Deceptive attempt to obtain information or trigger unsafe action. |
+| RAM | Volatile working memory. |
 | Router | Device forwarding packets between networks. |
-| SSD | Solid State Drive using flash memory. |
-| URL | Uniform Resource Locator; address of a web resource. |
-| VPN | Virtual Private Network; encrypted tunnel to an endpoint. |
+| SQL | Structured Query Language. |
+| SSD | Solid State Drive. |
+| TCP/UDP | Transport-layer protocols. |
+| URL | Uniform Resource Locator. |
+| VPN | Virtual Private Network. |
 | WAN | Wide Area Network. |
 | Wi-Fi | Wireless networking based on IEEE 802.11 standards. |
