@@ -70,3 +70,15 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes and [SECURITY.m
 This is an independent educational resource. It is not an official NIELIT CCC course, accredited qualification or guarantee of employment. Check the relevant awarding body's current requirements for formal certification.
 
 <div align="center">**Understand technology. Build practical skills. Work safely.**</div>
+
+
+## Offline Personal IT Teacher
+
+This repository also contains an offline-first, adaptive IT learning assistant built for practical learning in Termux/Debian. Its source code, teacher instructions, development progress and troubleshooting log are maintained separately:
+
+- **[Offline Personal IT Teacher — project overview](termux-lab/mentor-system/README.md)**
+- [Teacher instructions and lesson method](termux-lab/mentor-system/TEACHER.md)
+- [Development and learner progress](termux-lab/mentor-system/PROGRESS.md)
+- [Known issues and troubleshooting log](termux-lab/mentor-system/ERROR-LOG.md)
+
+The teacher project uses curated study material as its primary knowledge source and a local language model as supplementary support. Runtime assets (model weights, databases, temporary builds and the external inference-engine checkout) are intentionally excluded from Git. See the project README for implementation status and validation notes.
