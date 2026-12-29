@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Backup files
+*.backup
+*.phase1-backup
+
+# Private and generated databases
+logs/*.db
+logs/*.sqlite
+logs/*.sqlite3
+
+# AI models and downloaded archives
+models/
+*.gguf
+*.bin
+*.zip
+
+# Temporary build and download files
+temp/
+
+# External llama.cpp repository (managed separately)
+engine/
+
+# Local environment and secrets
+.env
+.venv/
+venv/
